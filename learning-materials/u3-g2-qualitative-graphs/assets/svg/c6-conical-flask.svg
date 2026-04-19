@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+  <rect x="0" y="0" width="400" height="600" fill="#F5F1EB"/>
+  <rect x="8" y="8" width="384" height="584" fill="none" stroke="#EBE3D6" stroke-width="2" rx="12"/>
+
+  <rect x="8" y="8" width="384" height="60" fill="#EBE3D6" rx="12"/>
+  <rect x="8" y="48" width="384" height="20" fill="#EBE3D6"/>
+  <text x="28" y="46" fill="#C15F3C" font-size="26" font-weight="700">C6</text>
+  <text x="372" y="46" fill="#C15F3C" font-size="18" font-weight="600" text-anchor="end">삼각플라스크</text>
+
+  <!-- Conical flask: narrow neck at top, smooth curve widening to wide base -->
+  <!-- Neck top y=110 width 60 (x 170-230); base y=488 width 240 (x 80-320) -->
+  <g>
+    <!-- Neck opening ellipse -->
+    <ellipse cx="200" cy="110" rx="30" ry="8" fill="#E8DFD0" stroke="#706F6A" stroke-width="2"/>
+    <!-- Body path with smooth curve -->
+    <path d="M 170 110
+             L 170 180
+             C 170 220, 130 250, 110 310
+             C 90 370, 80 420, 80 460
+             Q 80 486 100 488
+             L 300 488
+             Q 320 486 320 460
+             C 320 420, 310 370, 290 310
+             C 270 250, 230 220, 230 180
+             L 230 110"
+          fill="#E8DFD0" stroke="#706F6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Water surface at ~40% height from bottom (top=110,bot=488,40%up=488-151=337) -->
+    <!-- At y=337 the width is in the curved region: approximate x from curve ~115 to 285 -->
+    <line x1="120" y1="337" x2="280" y2="337" stroke="#706F6A" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="290" y="341" fill="#706F6A" font-size="13">수면 예시</text>
+  </g>
+
+  <rect x="8" y="510" width="384" height="82" fill="#EBE3D6" rx="12"/>
+  <text x="200" y="540" fill="#2D2D2D" font-size="20" font-weight="700" text-anchor="middle">삼각플라스크</text>
+  <text x="200" y="568" fill="#2D2D2D" font-size="13" text-anchor="middle">위로 갈수록 좁아짐 → 매끄러운 곡선 (아래로 볼록)</text>
+</svg>

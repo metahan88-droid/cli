@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+  <rect x="0" y="0" width="400" height="600" fill="#F5F1EB"/>
+  <rect x="8" y="8" width="384" height="584" fill="none" stroke="#EBE3D6" stroke-width="2" rx="12"/>
+
+  <rect x="8" y="8" width="384" height="60" fill="#EBE3D6" rx="12"/>
+  <rect x="8" y="48" width="384" height="20" fill="#EBE3D6"/>
+  <text x="28" y="46" fill="#C15F3C" font-size="26" font-weight="700">C4</text>
+  <text x="372" y="46" fill="#C15F3C" font-size="18" font-weight="600" text-anchor="end">얇 위 두꺼움</text>
+
+  <!-- Top thin cylinder: from y=110 to y=280, width 80 (x 160-240) -->
+  <!-- Bottom thick cylinder: from y=280 to y=488, width 220 (x 90-310) -->
+  <g>
+    <!-- Top ellipse of thin cylinder -->
+    <ellipse cx="200" cy="110" rx="40" ry="10" fill="#E8DFD0" stroke="#706F6A" stroke-width="2"/>
+    <!-- Thin cylinder body -->
+    <line x1="160" y1="110" x2="160" y2="280" stroke="#706F6A" stroke-width="2"/>
+    <line x1="240" y1="110" x2="240" y2="280" stroke="#706F6A" stroke-width="2"/>
+    <rect x="160" y="110" width="80" height="170" fill="#E8DFD0"/>
+
+    <!-- Horizontal boundary: shelf at y=280 between thin and thick -->
+    <!-- Thick cylinder body -->
+    <path d="M 90 280 L 90 468 Q 90 486 110 488 L 290 488 Q 310 486 310 468 L 310 280 L 240 280 L 240 110 M 160 110 L 160 280 L 90 280 Z" fill="#E8DFD0" stroke="none"/>
+    <path d="M 90 280 L 160 280" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 240 280 L 310 280" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 90 280 L 90 468 Q 90 486 110 488 L 290 488 Q 310 486 310 468 L 310 280" fill="none" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Redraw fill seams -->
+    <rect x="161" y="111" width="78" height="169" fill="#E8DFD0"/>
+
+    <!-- Water surface at 40% height of total container (top=110, bottom=488, 40% up = 488-151=337) -->
+    <line x1="92" y1="337" x2="308" y2="337" stroke="#706F6A" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="320" y="341" fill="#706F6A" font-size="13">수면 예시</text>
+  </g>
+
+  <rect x="8" y="510" width="384" height="82" fill="#EBE3D6" rx="12"/>
+  <text x="200" y="540" fill="#2D2D2D" font-size="20" font-weight="700" text-anchor="middle">얇 위 두꺼움 결합</text>
+  <text x="200" y="568" fill="#2D2D2D" font-size="13" text-anchor="middle">경계에서 기울기가 완만 → 가파름으로 꺾임</text>
+</svg>

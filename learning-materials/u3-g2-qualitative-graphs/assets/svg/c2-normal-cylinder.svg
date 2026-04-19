@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+  <rect x="0" y="0" width="400" height="600" fill="#F5F1EB"/>
+  <rect x="8" y="8" width="384" height="584" fill="none" stroke="#EBE3D6" stroke-width="2" rx="12"/>
+
+  <rect x="8" y="8" width="384" height="60" fill="#EBE3D6" rx="12"/>
+  <rect x="8" y="48" width="384" height="20" fill="#EBE3D6"/>
+  <text x="28" y="46" fill="#C15F3C" font-size="26" font-weight="700">C2</text>
+  <text x="372" y="46" fill="#C15F3C" font-size="18" font-weight="600" text-anchor="end">보통 원통</text>
+
+  <!-- Medium cylinder: width ~140 -->
+  <g>
+    <ellipse cx="200" cy="110" rx="70" ry="14" fill="#E8DFD0" stroke="#706F6A" stroke-width="2"/>
+    <path d="M 130 110 L 130 470 Q 130 484 145 486 L 255 486 Q 270 484 270 470 L 270 110" fill="#E8DFD0" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="132" y1="333" x2="268" y2="333" stroke="#706F6A" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="280" y="337" fill="#706F6A" font-size="13">수면 예시</text>
+  </g>
+
+  <rect x="8" y="510" width="384" height="82" fill="#EBE3D6" rx="12"/>
+  <text x="200" y="540" fill="#2D2D2D" font-size="20" font-weight="700" text-anchor="middle">보통 원통</text>
+  <text x="200" y="568" fill="#2D2D2D" font-size="13" text-anchor="middle">기준 용기 → 중간 기울기 직선 그래프</text>
+</svg>

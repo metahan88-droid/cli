@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+  <!-- Card background -->
+  <rect x="0" y="0" width="400" height="600" fill="#F5F1EB"/>
+  <rect x="8" y="8" width="384" height="584" fill="none" stroke="#EBE3D6" stroke-width="2" rx="12"/>
+
+  <!-- Top bar -->
+  <rect x="8" y="8" width="384" height="60" fill="#EBE3D6" rx="12"/>
+  <rect x="8" y="48" width="384" height="20" fill="#EBE3D6"/>
+  <text x="28" y="46" fill="#C15F3C" font-size="26" font-weight="700">C1</text>
+  <text x="372" y="46" fill="#C15F3C" font-size="18" font-weight="600" text-anchor="end">얇은 원통</text>
+
+  <!-- Central illustration area: container 240x380, centered at x=200, vertical center ~290 -->
+  <!-- Thin cylinder: width ~80, height 380, centered -->
+  <g>
+    <!-- Opening ellipse (top) -->
+    <ellipse cx="200" cy="110" rx="40" ry="10" fill="#E8DFD0" stroke="#706F6A" stroke-width="2"/>
+    <!-- Body -->
+    <path d="M 160 110 L 160 470 Q 160 480 170 482 L 230 482 Q 240 480 240 470 L 240 110" fill="#E8DFD0" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+    <!-- Bottom ellipse (hidden partial, just the arc is inside path) -->
+    <!-- Water surface dashed (at 40% height from bottom of container: bottom=482, top=110, height=372, 40% up = 482-149 = 333) -->
+    <line x1="162" y1="333" x2="238" y2="333" stroke="#706F6A" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="250" y="337" fill="#706F6A" font-size="13">수면 예시</text>
+  </g>
+
+  <!-- Bottom label band -->
+  <rect x="8" y="510" width="384" height="82" fill="#EBE3D6" rx="12"/>
+  <text x="200" y="540" fill="#2D2D2D" font-size="20" font-weight="700" text-anchor="middle">얇은 원통</text>
+  <text x="200" y="568" fill="#2D2D2D" font-size="13" text-anchor="middle">굵기 일정·얇음 → 수면이 빠르게 상승 → 가파른 직선 그래프</text>
+</svg>

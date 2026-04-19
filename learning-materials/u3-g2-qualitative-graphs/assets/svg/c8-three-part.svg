@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+  <rect x="0" y="0" width="400" height="600" fill="#F5F1EB"/>
+  <rect x="8" y="8" width="384" height="584" fill="none" stroke="#EBE3D6" stroke-width="2" rx="12"/>
+
+  <rect x="8" y="8" width="384" height="60" fill="#EBE3D6" rx="12"/>
+  <rect x="8" y="48" width="384" height="20" fill="#EBE3D6"/>
+  <text x="28" y="46" fill="#C15F3C" font-size="26" font-weight="700">C8</text>
+  <text x="372" y="46" fill="#C15F3C" font-size="18" font-weight="600" text-anchor="end">3파트 결합</text>
+
+  <!-- 3-part: thin cyl on top (y110-220 width 60), cone middle (y220-340 narrow→wide), wide cyl bottom (y340-488 width 220) -->
+  <g>
+    <!-- Thin cylinder opening -->
+    <ellipse cx="200" cy="110" rx="30" ry="8" fill="#E8DFD0" stroke="#706F6A" stroke-width="2"/>
+    <!-- Thin cylinder walls -->
+    <rect x="170" y="110" width="60" height="110" fill="#E8DFD0"/>
+    <line x1="170" y1="110" x2="170" y2="220" stroke="#706F6A" stroke-width="2"/>
+    <line x1="230" y1="110" x2="230" y2="220" stroke="#706F6A" stroke-width="2"/>
+
+    <!-- Cone middle: from (170,220)-(230,220) widening to (90,340)-(310,340) -->
+    <polygon points="170,220 230,220 310,340 90,340" fill="#E8DFD0"/>
+    <line x1="170" y1="220" x2="90" y2="340" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="230" y1="220" x2="310" y2="340" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Wide cylinder bottom -->
+    <rect x="90" y="340" width="220" height="140" fill="#E8DFD0"/>
+    <path d="M 90 340 L 90 468 Q 90 486 110 488 L 290 488 Q 310 486 310 468 L 310 340" fill="#E8DFD0" stroke="#706F6A" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Water surface at 40% height (top=110,bot=488,40%up=337); at y=337 inside cone, width linearly: at y=220 width60, y=340 width220 → at 337 ~ w=60+(220-60)*(117/120)=216 → x from 92 to 308 -->
+    <line x1="94" y1="337" x2="306" y2="337" stroke="#706F6A" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="316" y="341" fill="#706F6A" font-size="13">수면 예시</text>
+  </g>
+
+  <rect x="8" y="510" width="384" height="82" fill="#EBE3D6" rx="12"/>
+  <text x="200" y="540" fill="#2D2D2D" font-size="20" font-weight="700" text-anchor="middle">3파트 결합 용기</text>
+  <text x="200" y="568" fill="#2D2D2D" font-size="13" text-anchor="middle">완만 직선 → 곡선(점점 가팔라짐) → 매우 가파른 직선</text>
+</svg>

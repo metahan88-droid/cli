@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" font-family="Malgun Gothic, 맑은 고딕, sans-serif">
+  <rect x="0" y="0" width="400" height="600" fill="#F5F1EB"/>
+  <rect x="8" y="8" width="384" height="584" fill="none" stroke="#EBE3D6" stroke-width="2" rx="12"/>
+
+  <rect x="8" y="8" width="384" height="60" fill="#EBE3D6" rx="12"/>
+  <rect x="8" y="48" width="384" height="20" fill="#EBE3D6"/>
+  <text x="28" y="46" fill="#C15F3C" font-size="26" font-weight="700">C7</text>
+  <text x="372" y="46" fill="#C15F3C" font-size="18" font-weight="600" text-anchor="end">구형 용기</text>
+
+  <!-- Sphere body with narrow neck at top and narrow base -->
+  <!-- neck top y=110 width 50, bulge middle y=300 width 220, base y=488 width 50 -->
+  <g>
+    <!-- Top opening ellipse -->
+    <ellipse cx="200" cy="110" rx="25" ry="7" fill="#E8DFD0" stroke="#706F6A" stroke-width="2"/>
+    <!-- Body: neck → round bulb → narrow base -->
+    <path d="M 175 110
+             L 175 155
+             C 175 175, 100 195, 90 290
+             C 85 360, 130 430, 175 445
+             L 175 480
+             Q 175 488 185 488
+             L 215 488
+             Q 225 488 225 480
+             L 225 445
+             C 270 430, 315 360, 310 290
+             C 300 195, 225 175, 225 155
+             L 225 110"
+          fill="#E8DFD0" stroke="#706F6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Water surface at 40% height (top=110,bot=488, 40%up=488-151=337) -->
+    <!-- At y=337 approximate x edges of bulb ~100-300 -->
+    <line x1="102" y1="337" x2="298" y2="337" stroke="#706F6A" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <text x="308" y="341" fill="#706F6A" font-size="13">수면 예시</text>
+  </g>
+
+  <rect x="8" y="510" width="384" height="82" fill="#EBE3D6" rx="12"/>
+  <text x="200" y="540" fill="#2D2D2D" font-size="20" font-weight="700" text-anchor="middle">구형 용기</text>
+  <text x="200" y="568" fill="#2D2D2D" font-size="13" text-anchor="middle">가운데가 가장 굵음 → U자 기울기 → S자 곡선 그래프</text>
+</svg>
